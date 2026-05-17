@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice RPS-K</title>
+    <meta name="description" content="A 12-sided dice game of Rock, Paper, Scissors, and Killall">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Dice RPS-K</h1>
+            <p>Roll the 12-sided dice to battle!</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="player-score" id="p1-score-board">
+                <h2>Player 1</h2>
+                <span class="score" id="p1-score">0</span>
+            </div>
+            <div class="player-score" id="p2-score-board">
+                <h2>Player 2</h2>
+                <span class="score" id="p2-score">0</span>
+            </div>
+        </section>
+
+        <section class="battlefield">
+            <div class="dice-container" id="p1-dice-container">
+                <div class="dice" id="p1-dice">?</div>
+            </div>
+            <div class="vs-text">VS</div>
+            <div class="dice-container" id="p2-dice-container">
+                <div class="dice" id="p2-dice">?</div>
+            </div>
+        </section>
+
+        <section class="controls">
+            <button id="roll-btn" class="primary-btn">Roll Dice</button>
+        </section>
+
+        <section class="result-display">
+            <h2 id="result-text">Ready to Battle</h2>
+        </section>
+    </div>
+
+    <!-- Need to include logic scripts before main, or bundle them. For simplicity in Vanilla without bundler: -->
+    <script src="js/gameLogic.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

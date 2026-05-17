@@ -1,0 +1,14 @@
+{
+  "name": "dice-rockpapersissors",
+  "version": "1.0.0",
+  "description": "12-Sided Dice RPS-K Game",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
